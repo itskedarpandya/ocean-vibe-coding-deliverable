@@ -6,7 +6,6 @@ data/*
 output/*
 !output/README.md
 !output/charts/
-output/charts/*
 !output/charts/.gitkeep
 
 # Profiler cache — rebuilt automatically, keyed to your files
