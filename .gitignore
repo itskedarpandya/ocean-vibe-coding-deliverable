@@ -1,0 +1,29 @@
+# Your datasets — often large, and not ours to redistribute
+data/*
+!data/README.md
+
+# Anything your scripts produce
+output/*
+!output/README.md
+!output/charts/
+output/charts/*
+!output/charts/.gitkeep
+
+# Profiler cache — rebuilt automatically, keyed to your files
+.opencode/.profile-cache/
+
+# Keys. Never commit these.
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
